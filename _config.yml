@@ -1,0 +1,8 @@
+title: "Effect Business Knowledge Base"
+description: "Every purchase creates a ripple effect in your community"
+url: "https://effectbusiness.github.io"
+theme: minima
+header_pages:
+  - index.md
+plugins:
+  - jekyll-seo-tag
