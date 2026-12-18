@@ -13,6 +13,8 @@ Every purchase creates a ripple effect in your community
 ## Topics
 
 - [Beauty & Grooming on Effect Business](/topics/beauty-grooming/)
+- [Pets & Animals on Effect Business](/topics/pets/)
+- [Retail & Shopping on Effect Business](/topics/retail/)
 - [Home Services on Effect Business](/topics/home-services/)
 
 ## Areas
@@ -23,3 +25,4 @@ Every purchase creates a ripple effect in your community
 ## Featured Businesses
 
 - [AC Plus Heating & Air Wrightwood — Effect Business](/clients/ac-plus-heating-air-wrightwood/)
+- [Poulin Cooling A/C and Refrigeration — Effect Business](/clients/poulin-cooling/)
